@@ -57,3 +57,15 @@ From a terminal:
 ## Known problems
 - Theme and wallpaper menus still need work.
 - It can lag or stop working in VirtualBox.
+
+## Help make it better
+Can you fix a problem or add something cool? Please do!
+
+1. Fork this repository.
+2. Make your changes and run `python3 tests/test_themes.py`.
+3. Open a pull request.
+
+Ideas wanted: a better theme and wallpaper picker, smoother performance, and testing on real laptops and PCs. Found a bug? Open an issue.
+
+## Credits
+Theme colours and wallpapers come from the Omarchy project. a-786 is independent and not affiliated with it.
