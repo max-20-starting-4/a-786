@@ -8,8 +8,8 @@ Official Arch packages only.
 ## Install
 Start from Arch with a normal user that can use `sudo`, and a working internet connection.
 
-    sudo pacman -S --needed unzip
-    unzip a-786-dotfiles.zip
+    sudo pacman -S --needed git
+    git clone https://github.com/max-20-starting-4/a-786.git
     cd a-786
     ./install.sh
 
@@ -53,3 +53,7 @@ From a terminal:
 
 ## Tests
     python3 tests/test_themes.py
+
+## Known problems
+- Theme and wallpaper menus still need work.
+- It can lag or stop working in VirtualBox.
